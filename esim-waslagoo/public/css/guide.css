@@ -238,3 +238,13 @@ td .sub,.table-wrap .sub{display:block;font-weight:400;font-size:12.5px;color:va
   .site-nav{gap:11px;font-size:13px}
   .site-nav .pill{padding:7px 12px}
 }
+
+/* ===== partner button near the top of each guide ===== */
+.cta-top{display:grid;grid-template-columns:1fr auto;gap:8px 18px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:14px;padding:16px 20px;margin:0 0 18px}
+.cta-top strong{font-size:17px}
+.cta-top p{margin:2px 0 0;font-size:15px;color:var(--ink-soft)}
+.cta-top small{grid-column:1/-1;font-size:12.5px;color:var(--ink-soft)}
+/* fixed blue: readable white text in light and dark mode */
+.cta-top .btn{background:#3B4CC4;color:#fff}
+@media(max-width:560px){.cta-top{grid-template-columns:1fr}.cta-top .btn{justify-content:center}}
+@media print{.cta-top{display:none}}

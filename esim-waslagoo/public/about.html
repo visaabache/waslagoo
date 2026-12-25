@@ -57,7 +57,7 @@
   "name": "Waslagoo",
   "url": "https://waslagoo.com/",
   "logo": "https://waslagoo.com/icon-512.png",
-  "description": "Waslagoo helps tourists visiting Morocco stay connected with instant eSIM data plans, sold via official Airalo partnership.",
+  "description": "Waslagoo helps tourists visiting Morocco stay connected with eSIM data plans sold by Airalo. Waslagoo is an independent affiliate site.",
   "areaServed": { "@type": "Country", "name": "Morocco" },
   "sameAs": ["https://instagram.com/waslagoo", "https://facebook.com/waslagoo", "https://tiktok.com/@waslagoo", "https://x.com/waslagoo"]
 }
@@ -869,7 +869,7 @@
   .about-cta p a{color:#fff;text-decoration:underline;}
   .about-cta .btn-primary{background:#fff;color:var(--blue-deep);box-shadow:0 6px 18px rgba(0,0,0,.2);}
 </style>
-  <script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A5955808-d328-4f7b-ae0d-db1a1e9fc1071.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+  <script src="/js/site.js" defer></script>
 </head>
 <body>
 
@@ -1076,15 +1076,15 @@
   var seoText = {
     fr: {
       title: "eSIM Maroc pour touristes — Internet dès l'atterrissage | Waslagoo",
-      desc: "Restez connecté au Maroc sans roaming ni carte SIM physique. eSIM instantanée pour touristes britanniques, français et européens. Partenaire officiel Airalo.",
+      desc: "Restez connecté au Maroc sans roaming ni carte SIM physique. eSIM instantanée pour touristes britanniques, français et européens. Partenaire affilié Airalo.",
       ogTitle: "eSIM Maroc pour touristes — Connecté dès l'atterrissage | Waslagoo",
-      ogDesc: "Pas de roaming, pas de file d'attente pour une SIM. Installez votre eSIM Maroc avant de partir. Partenaire officiel Airalo."
+      ogDesc: "Pas de roaming, pas de file d'attente pour une SIM. Installez votre eSIM Maroc avant de partir. Partenaire affilié Airalo."
     },
     en: {
       title: "Morocco eSIM for Tourists — Online the Moment You Land | Waslagoo",
-      desc: "Stay connected in Morocco with no roaming charges and no physical SIM swap. Instant eSIM for UK, French and European travellers. Official Airalo partner.",
+      desc: "Stay connected in Morocco with no roaming charges and no physical SIM swap. Instant eSIM for UK, French and European travellers. Airalo affiliate partner.",
       ogTitle: "Morocco eSIM for Tourists — Connected the Moment You Land | Waslagoo",
-      ogDesc: "No roaming bills, no airport SIM queue. Install your Morocco eSIM before you fly. Official Airalo partner."
+      ogDesc: "No roaming bills, no airport SIM queue. Install your Morocco eSIM before you fly. Airalo affiliate partner."
     }
   };
   function setLang(lang){
@@ -1101,6 +1101,10 @@
     document.getElementById('tw-desc').setAttribute('content', t.ogDesc);
     var activeCurrency = document.getElementById('btn-gbp') && document.getElementById('btn-gbp').classList.contains('active') ? 'GBP' : 'EUR';
     if(typeof setCurrency === 'function') setCurrency(activeCurrency);
+    var home = lang === 'en' ? '/en/' : '/';
+    document.querySelectorAll('a[href="/"],a[href^="/#"],a[href="/en/"],a[href^="/en/#"]').forEach(function(a){
+      a.setAttribute('href', home + a.getAttribute('href').replace(/^[^#]*/, ''));
+    });
     try{ localStorage.setItem('waslagoo-lang', lang); }catch(e){}
   }
   try{
@@ -1204,8 +1208,8 @@
     document.body.classList.add('intro-active');
 
     var messages = {
-      fr: 'Partenaire officiel Airalo pour le Maroc.',
-      en: 'Official Airalo partner for Morocco.'
+      fr: 'Partenaire affilié Airalo pour le Maroc.',
+      en: 'Airalo affiliate partner for Morocco.'
     };
     var currentLang = document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'fr';
     var text = messages[currentLang];
