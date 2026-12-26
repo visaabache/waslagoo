@@ -6,7 +6,6 @@
   var $ = function (i) { return document.getElementById(i); };
   var cells = [].slice.call(document.querySelectorAll('.prow a'));
   var plans = cells.map(function (a) { return { d: +a.dataset.d, g: +a.dataset.g, p: +a.dataset.p, el: a }; });
-  var tiles = document.querySelectorAll('.days-band i');
   var cur = 'EUR';
   try { if (localStorage.getItem('waslagoo-currency') === 'GBP') cur = 'GBP'; } catch (e) {}
 
@@ -41,7 +40,6 @@
     $('pf-tip').textContent = c.short
       ? (fr ? 'C\'est le plus grand forfait pour cette durée. Vous pourrez recharger dans l\'application Airalo.' : 'This is the largest plan for that length. You can top up in the Airalo app.')
       : !p.g ? (fr ? 'Vérifiez les conditions d\'usage raisonnable d\'Airalo avant l\'achat.' : 'Check Airalo\'s fair-use terms before you buy.') : '';
-    tiles.forEach(function (t, i) { t.classList.toggle('on', i < d); });
     plans.forEach(function (q) { q.el.classList.toggle('match', q === p); });
     if (moveTab) showDay(p.d);
   }
