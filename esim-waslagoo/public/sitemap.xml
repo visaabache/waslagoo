@@ -1,27 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://waslagoo.com/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/about</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/fr/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/fr/about</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/morocco-esim-from-europe</loc><lastmod>2026-12-26</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://waslagoo.com/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/"/></url>
+  <url><loc>https://waslagoo.com/fr/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/"/></url>
+  <url><loc>https://waslagoo.com/about</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/about"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/about"/></url>
   <url><loc>https://waslagoo.com/agadir-airport-esim</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/best-morocco-esim-plan-by-trip-length</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/how-to-install-esim-iphone-android-morocco</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/morocco-esim-not-working-fixes</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/is-my-phone-esim-compatible-uk</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/airalo-promo-code-morocco</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/marrakech-airport-esim-sim-card-guide</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/casablanca-airport-esim-train-taxi-guide</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/landing-at-agadir-airport-uk-guide</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/"/></url>
   <url><loc>https://waslagoo.com/blog/agadir-airport-sim-card-vs-esim</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/esim-vs-roaming-morocco</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/whatsapp-calls-morocco-travellers</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/taghazout-surf-trip-mobile-data</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://waslagoo.com/blog/agadir-family-holiday-phone-data</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://waslagoo.com/blog/uk-winter-sun-agadir-phone-checklist</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/airalo-promo-code-morocco</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/best-morocco-esim-plan-by-trip-length</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/casablanca-airport-esim-train-taxi-guide</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://waslagoo.com/blog/esim-maroc-guide-voyageurs-francais</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/esim-vs-roaming-morocco</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/how-to-install-esim-iphone-android-morocco</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/how-to-install-esim-iphone-android-morocco"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/installer-esim-maroc-iphone-android"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/how-to-install-esim-iphone-android-morocco"/></url>
+  <url><loc>https://waslagoo.com/blog/is-my-phone-esim-compatible-uk</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/landing-at-agadir-airport-uk-guide</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/marrakech-airport-esim-sim-card-guide</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/marrakech-airport-esim-sim-card-guide"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/aeroport-marrakech-esim-carte-sim-taxi"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/marrakech-airport-esim-sim-card-guide"/></url>
+  <url><loc>https://waslagoo.com/blog/morocco-esim-from-europe</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/morocco-esim-not-working-fixes</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/morocco-esim-not-working-fixes"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/esim-maroc-ne-fonctionne-pas"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/morocco-esim-not-working-fixes"/></url>
+  <url><loc>https://waslagoo.com/blog/morocco-sim-card-vs-esim</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/morocco-sim-card-vs-esim"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/carte-sim-maroc-ou-esim"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/morocco-sim-card-vs-esim"/></url>
+  <url><loc>https://waslagoo.com/blog/taghazout-surf-trip-mobile-data</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/uk-winter-sun-agadir-phone-checklist</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/blog/whatsapp-calls-morocco-travellers</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://waslagoo.com/fr/about</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/about"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/about"/></url>
+  <url><loc>https://waslagoo.com/fr/blog/</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/"/></url>
+  <url><loc>https://waslagoo.com/fr/blog/aeroport-marrakech-esim-carte-sim-taxi</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/marrakech-airport-esim-sim-card-guide"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/aeroport-marrakech-esim-carte-sim-taxi"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/marrakech-airport-esim-sim-card-guide"/></url>
+  <url><loc>https://waslagoo.com/fr/blog/carte-sim-maroc-ou-esim</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/morocco-sim-card-vs-esim"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/carte-sim-maroc-ou-esim"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/morocco-sim-card-vs-esim"/></url>
+  <url><loc>https://waslagoo.com/fr/blog/esim-maroc-ne-fonctionne-pas</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/morocco-esim-not-working-fixes"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/esim-maroc-ne-fonctionne-pas"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/morocco-esim-not-working-fixes"/></url>
+  <url><loc>https://waslagoo.com/fr/blog/installer-esim-maroc-iphone-android</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://waslagoo.com/blog/how-to-install-esim-iphone-android-morocco"/><xhtml:link rel="alternate" hreflang="fr" href="https://waslagoo.com/fr/blog/installer-esim-maroc-iphone-android"/><xhtml:link rel="alternate" hreflang="x-default" href="https://waslagoo.com/blog/how-to-install-esim-iphone-android-morocco"/></url>
+  <url><loc>https://waslagoo.com/fr/blog/roaming-maroc-forfaits-francais</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://waslagoo.com/privacy</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://waslagoo.com/terms</loc><lastmod>2026-09-21</lastmod></url>
 </urlset>
