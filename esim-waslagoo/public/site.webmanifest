@@ -1,8 +1,8 @@
 {
   "name": "Waslagoo",
   "short_name": "Waslagoo",
-  "description": "eSIM Maroc pour touristes — Internet dès l'atterrissage.",
-  "lang": "fr",
+  "description": "Morocco eSIM plans for travellers from Europe.",
+  "lang": "en-GB",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",

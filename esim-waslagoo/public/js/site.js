@@ -37,7 +37,7 @@
     window.gtag('event', 'affiliate_click', {
       partner: 'airalo',
       position: pos,
-      label: a.textContent.replace(/\s+/g, ' ').trim().slice(0, 60),
+      label: (a.getAttribute('data-label') || a.textContent).replace(/\s+/g, ' ').trim().slice(0, 60),
       transport_type: 'beacon'
     });
   }
@@ -80,13 +80,13 @@
     document.body.appendChild(b);
   }
 
-  // French home page only: offer the English version to visitors whose browser is not in French
-  function suggestEnglish() {
-    if (location.pathname !== '/' || /^fr/i.test(navigator.language || 'fr') || read('waslagoo-lang-hint') === 'no') return;
+  // English home page only: offer the French version to visitors whose browser is in French
+  function suggestFrench() {
+    if (location.pathname !== '/' || !/^fr/i.test(navigator.language || '') || read('waslagoo-lang-hint') === 'no') return;
     var d = document.createElement('div');
     d.className = 'wl-lang';
-    d.lang = 'en';
-    d.innerHTML = 'This page is also in English. <a href="/en/">View in English</a><button type="button" aria-label="Close">×</button>';
+    d.lang = 'fr';
+    d.innerHTML = 'Ce site existe aussi en français. <a href="/fr/">Voir en français</a><button type="button" aria-label="Fermer">×</button>';
     d.querySelector('button').addEventListener('click', function () { save('waslagoo-lang-hint', 'no'); d.remove(); });
     document.body.insertBefore(d, document.body.firstChild);
   }
@@ -104,7 +104,7 @@
       k.addEventListener('click', banner);
     }
     document.querySelectorAll('[data-cookie-settings]').forEach(function (x) { x.addEventListener('click', banner); });
-    suggestEnglish();
+    suggestFrench();
     var c = read(KEY);
     if (c === 'yes') start(); else if (c !== 'no') banner();
   }
